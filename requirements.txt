@@ -1,0 +1,67 @@
+# LangChain Core
+langchain
+langchain-core
+langchain-classic   # legacy parsers like StructuredOutputParser
+
+# OpenAI Integration
+langchain-openai
+openai
+
+# Anthropic Integration
+langchain-anthropic
+
+# Google Gemini (PaLM) Integration
+langchain-google-genai
+google-generativeai
+
+# Hugging Face Integration
+langchain-huggingface
+transformers
+huggingface-hub
+
+# Environment Variable Management
+python-dotenv
+
+# Machine Learning Utilities
+numpy
+scikit-learn
+
+# Local Hugging Face embeddings
+sentence-transformers
+
+# UI (Prompts/prompt_ui.py)
+streamlit
+
+# Needed by chain.get_graph().print_ascii()
+grandalf
+
+# ---------------- RAG ----------------
+# Text splitting
+langchain-text-splitters
+langchain-experimental   # SemanticChunker
+tiktoken                 # token-based splitting
+
+# Document loaders, FAISS, BM25, Wikipedia (langchain-community is frozen but still works)
+langchain-community
+pypdf
+beautifulsoup4
+rank_bm25
+wikipedia
+
+# Vector stores
+langchain-chroma
+faiss-cpu
+langchain-qdrant
+# Optional - need a database / account:
+# langchain-postgres psycopg[binary]
+# langchain-pinecone
+
+# Advanced retrievers
+lark                     # SelfQueryRetriever
+
+# YouTube chatbot
+youtube-transcript-api
+
+# Production API
+fastapi
+uvicorn

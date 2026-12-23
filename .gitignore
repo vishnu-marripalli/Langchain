@@ -1,0 +1,14 @@
+.env
+venv/
+__pycache__/
+*.pyc
+_backup_before_fixes/
+
+# RAG: generated indexes, caches, databases
+RAG/Production/storage/
+RAG/**/chroma_db/
+RAG/**/my_chroma_db/
+RAG/**/faiss_index/
+RAG/**/video_indexes/
+RAG/**/inmemory_store.json
+.ipynb_checkpoints/
